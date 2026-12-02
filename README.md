@@ -3,7 +3,7 @@
 [![Status dos Testes](https://img.shields.io/badge/Testes-19%20Passaram%20%2F%200%20Falhas-success)](tests/test_all.js)
 [![Node.js](https://img.shields.io/badge/Node.js-v18%2B%20%7C%20v20%2B%20%7C%20v24%2B-blue)](package.json)
 [![Licença Acadêmica](https://img.shields.io/badge/Licen%C3%A7a-Acad%C3%AAmica%20%26%20Demonstra%C3%A7%C3%A3o-pink)](README.md)
-[![Identidade Visual](https://img.shields.io/badge/UI%2FUX-Amandinha%20Pink%20Executive-ff9ec6)](frontend/css/style.css)
+[![Identidade Visual](https://img.shields.io/badge/UI%2FUX-Tayla%20Pink%20Executive-ff9ec6)](frontend/css/style.css)
 
 > **⚠️ AVISO REGULATÓRIO & ACADÊMICO:**  
 > Este projeto foi desenvolvido para fins **acadêmicos, didáticos e de demonstração tecnológica**. Não se destina a uso clínico, assistencial ou diagnóstico real em ambiente hospitalar sem validação técnica, ensaios clínicos, conformidade jurídica com a LGPD e certificação por órgãos de vigilância sanitária.
